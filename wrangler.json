@@ -10,7 +10,7 @@
 	},
 	"r2_buckets": [
 		{
-			"binding": "bucket",
+			"binding": "bangladesh-studio",
 			"bucket_name": "bd-files",
 			"preview_bucket_name": "bd-files"
 		}
